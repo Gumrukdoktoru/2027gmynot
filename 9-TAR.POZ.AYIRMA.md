@@ -4,6 +4,8 @@
 
 **2. **Eşya ticaretine ilişkin özel hükümlerle belirlenmiş diğer önlemler, gerektiği takdirde, söz konusu eşyanın tarife pozisyonuna göre uygulanır.
 
+> 🔥 **Çıkmış:** GM 2021/S59 · GM 2021/S73
+
 **3. **Gümrük Tarifesi:
 
 a) Cumhurbaşkanınca kabul edilen Türk Gümrük Tarife
@@ -17,6 +19,8 @@ c) Türk Gümrük Tarifesinin kapsadığı eşyaya uygulanacak;
 - Tarım politikası veya tarım ürünlerinin işlenmesi sonucu elde edilen bazı ürünlere  uygulanan  özel  düzenlemeler  çerçevesinde  alınan  ithalat  vergilerini,* *
 
 d) Türkiye'nin bazı ülkeler veya ülke grupları ile yaptığı tercihli bir tarife uygulaması gerektiren anlaşmalarda yer alan tercihli tarife uygulamalarını,
+
+> 🔥 **Çıkmış:** GMY 2021/S27
 
 e) Türkiye tarafından tek taraflı olarak bazı ülkeler, ülke grupları veya toprak parçaları için tanınan tercihli tarife uygulamalarını,
 
@@ -72,17 +76,25 @@ e) Fasıl başlığı: Türk Gümrük Tarife Cetvelinde yer alan fasılların ba
 
 f) Fasıl notu: Türk Gümrük Tarife Cetvelinde fasıl başlıklarından sonra gelmek üzere, fasıllarla ilgili yapılan açıklamaların yer aldığı kayıtları,
 
+> 🔥 **Çıkmış:** GMY 2025/S94
+
 g) Gümrük tarife istatistik pozisyonu: Türk Gümrük Tarife Cetvelinde, oniki rakamdan oluşan pozisyonu,
 
 ğ) İşlenmiş tarım ürünleriyle ilgili özel düzenlemeler: Tarım ürünlerinin işlenmesi sonucu elde edilen işlenmiş tarım ürünlerinin ticaretinde uygulanan özel hükümleri,
 
+> 🔥 **Çıkmış:** GMY 2024/S37
+
 h) Kota: Bir takvim yılı içinde veya muayyen bir dönem itibarıyla yapılmasına izin verilen ithalatın miktar ve/veya değerini,
+
+> 🔥 **Çıkmış:** GMY 2026/S54
 
 ı) **Tarife alt pozisyonu**: Türk Gümrük Tarife Cetvelinde pozisyon numarasını izleyen iki rakam ile birlikte altılı rakamlarla ifade edilen grupları,
 
 i) Tarife kotası veya tarife kontenjanı: Bir mal ya da mal grubunun gümrük vergisi oranlarında belirli bir miktar veya değer için indirim yapılması ya da muafiyet sağlanmasını,
 
 j) Tarife önlemleri: Dış ticaretin serbest piyasa koşullarında gelişmesine, konulan gümrük vergileri ile engel olunmasını,
+
+> 🔥 **Çıkmış:** GMY 2023/S96
 
 k) Tarife pozisyonu: Türk Gümrük Tarife Cetvelinde fasıla ilişkin ilk iki rakamdan sonra gelen iki rakamla birlikte dörtlü rakamlarla ifade edilen grupları,
 

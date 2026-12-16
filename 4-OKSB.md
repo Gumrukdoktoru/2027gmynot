@@ -1,5 +1,7 @@
 **Onaylanmış kişi statüsü verilebilecek kişiler**
 
+> 🔥 **Çıkmış:** GMY 2024/S75
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****22 -**** **(1) Gümrük mevzuatı kapsamında gümrük işlem ve uygulamalarının kolaylaştırılması amacıyla belirlenen basitleştirilmiş usul, uygulama ve yetkilerden yararlanmak üzere 23 ve 24 üncü maddelerde belirlenmiş koşulları sağlayan, Türkiye Gümrük Bölgesinde yerleşik ve en az iki yıldır fiilen faaliyette bulunan gerçek ve tüzel kişilere talep etmeleri halinde onaylanmış kişi statüsü verilir.
 
 (2) 24 üncü maddede belirtilen devir, birleşme veya kısmi bölünme hallerinde onaylanmış kişi statü belgesi başvurusunda bulunacak kişilerden birinci fıkrada belirtilen en az iki yıldır fiilen faaliyette bulunma koşulu aranmaz.* *
@@ -13,6 +15,8 @@
 a) Yönetim kurulu üyeleri, sermayesinin yüzde on ve fazlasına sahip gerçek kişiler ile gümrük ve dış ticaret işlemlerinde temsil yetkisini haiz çalışanlarının; devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, zimmet, irtikâp, rüşvet, güveni kötüye kullanma, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, hileli iflas, yalan tanıklık, suç uydurma ve iftira suçları ile ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama, uyuşturucu veya uyarıcı madde imal ve ticareti suçlarından ve bilişim alanında suçlardan mülga 1/3/1926 tarihli ve 765 sayılı Türk Ceza Kanunu ile 26/9/2004 tarihli ve  sayılı Türk Ceza Kanununa; vergi kaçakçılığı veya vergi kaçakçılığına teşebbüs suçlarından 4/1/1961 tarihli ve  sayılı Vergi Usul Kanununa; mülga 7/1/1932 tarihli ve  sayılı Kaçakçılığın Men ve Takibine Dair Kanuna, mülga 10/7/2003 tarihli ve  sayılı Kaçakçılıkla Mücadele Kanununa, 21/3/2007 tarihli ve  sayılı Kaçakçılıkla Mücadele Kanununa, 19/4/1990 tarihli ve  sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanununa, 20/2/1930 tarihli ve  sayılı Türk Parasının Kıymetini Koruma Hakkında Kanuna, 4/12/2003 tarihli ve 5015 sayılı Petrol Piyasası Kanununa, 11/10/2006 tarihli ve  sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanuna, 12/6/1933 tarihli ve  sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanuna, 3/6/1986 tarihli ve  sayılı Uyuşturucu Maddelerle İlgili Kanuna muhalefetten ceza veya mahkumiyet kararı bulunmaması,* *
 
 b) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem içerisinde vergi kaybına neden olan gümrük mevzuatı ihlali nedeniyle, haklarında Kanunun  inci maddeleri uyarınca Kanunun 241 inci maddesinin birinci fıkrasında öngörülen usulsüzlük cezasının üç katını aşan tutarda düzenlenmiş ceza kararı toplam sayısının, beşten fazla olmak koşuluyla, her bir dönemde işlem gören ithalat ve ihracata ilişkin gümrük beyannamesi toplam sayısının yüzde birini aşmaması,* *
+
+> 🔥 **Çıkmış:** GMY 2026/S24
 
 c) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem içerisinde vergi kaybına neden olan gümrük mevzuatı ihlali nedeniyle, haklarında Kanunun 234 ila 238 inci maddeleri uyarınca Kanunun  maddesinin birinci fıkrasında öngörülen usulsüzlük cezasının yetmiş beş katını aşan tutarda düzenlenmiş ceza kararı sayısı ve yine aynı tutardaki usulsüzlük cezasının ikiyüzelli katını aşan 3065 sayılı Katma Değer Vergisi Kanununun  maddesi ve 4760 sayılı Özel Tüketim Vergisi Kanununun  maddesi uyarınca düzenlenmiş ceza kararı sayısı toplamlarının, ikiden fazla olmak koşuluyla, her bir dönemde işlem gören ithalat ve ihracata ilişkin gümrük beyannamesi toplam sayısının binde üçünü aşmaması,
 
@@ -62,9 +66,13 @@ koşullarının tamamının sağlanması gerekir.
 
 a) Dış ticaret performansına ilişkin olarak aşağıdaki koşullardan en az birinin sağlanması:
 
+> 🔥 **Çıkmış:** GM 2025/S91
+
 1) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem itibarıyla asgari iki milyon FOB/ABD doları tutarında fiili ihracat yapılmış olması.* *
 
 2) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem içerisinde gerçekleştirilen ithalat ve fiili ihracat toplamının asgari bir milyon FOB/ABD doları fiili ihracat olmak üzere yedi milyon ABD doları tutarında olması
+
+> 🔥 **Çıkmış:** GM 2021/S18
 
 b) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı tarihten geriye dönük bir yıl içinde ortalama en az otuz işçi istihdam ediyor olması.
 
@@ -168,7 +176,11 @@ ifade eder.
 
 **MADDE ****4 -** (1) Gümrük Yönetmeliğinin 23 ve 24 üncü maddelerinde belirlenmiş koşulları sağlayan, gümrük mevzuatına göre Türkiye Gümrük Bölgesinde yerleşik gerçek ve tüzel kişilere, gümrük mevzuatı kapsamında belirlenen basitleştirilmiş usuller, uygulama ve yetkilerden yararlanmak üzere onaylanmış kişi statüsü tanınır.
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S94 · GMY 2025/S89 · GMY 2026/S73
+
 (2) Onaylanmış kişi statüsü sahiplerince, adlarına düzenlenen statü belgesi kapsamında belgelerinin geçerlilik süresi boyunca eksik beyan usulü, kısmi teminat uygulaması ile 42/A maddesinin ikinci fıkrasında yer alan beyanın kontrol türüne ilişkin kolaylaştırmadan yararlanılabilir.
+
+> 🔥 **Çıkmış:** GM 2024/S97
 
 (3) Onaylanmış kişi statüsü sahiplerine, talep etmeleri halinde, adlarına düzenlenen statü belgesi kapsamında belgenin geçerlilik süresi boyunca 31 ila 42 nci maddeler kapsamında götürü teminat yetkisi tanınabilir.
 
@@ -522,6 +534,8 @@ b) Dâhilde işleme rejimi dışında bu Tebliğin götürü teminat hükümleri
 
 **Götürü teminat uygulamasından yararlanılabilecek durumlar**
 
+> 🔥 **Çıkmış:** GM 2021/S39
+
 **MADDE ****32 -** (l) Götürü teminat, 4760 sayılı Özel Tüketim Vergisi Kanununun ekindeki (I) sayılı listede yer alan eşyaya ilişkin kamu alacakları hariç, eşyanın gümrükçe onaylanmış işlem veya kullanıma tabi tutulmasına ilişkin tüm kamu alacakları için geçerlidir
 
 **Kabul olunabilecek teminat**
@@ -665,6 +679,8 @@ Bu bentte belirtilen tutarların hesaplanmasında Gümrük nin 24 üncü nin iki
 (6) *(30.05.2022 / 31851 sayılı R.G. Sıra No:7 Tebliğ ile yürürlükten kaldırılmıştır)*
 
 **Mavi hat uygulaması**
+
+> 🔥 **Çıkmış:** GMY 2022/S95
 
 **MADDE ****43 -** (1) Mavi hat; onaylanmış kişi statüsüne sahip kişilerce sadece bu bölümde belirlenen ihracat beyannamelerinde yararlanılan, eşyanın çıkış işlemlerinin tamamlanmasından önce belge kontrolüne veya muayeneye tabi tutulmadığı hattır. Mavi hatta işlem gören eşyaya ilişkin beyanın kontrolü eşyanın çıkış işlemlerinin tamamlanmasından sonra yapılır.* *
 

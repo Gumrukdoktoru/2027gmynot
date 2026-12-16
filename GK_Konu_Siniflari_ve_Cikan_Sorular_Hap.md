@@ -203,7 +203,7 @@ Eğilim: son iki yılın (2024–2025) yıllık ortalaması ilk üç yılın ort
 
 - ★ İki kat usulsüzlük cezası: belge/bilginin yanlış verilmesi (a), vergi kaybı olmasa da ilişkinin beyan edilmemesi (b), ihraçta %10'u aşan fark (j), geçici ithal eşyasının bildirimsiz ama süresinde çıkışının belgelenmesi (m). (GK 241/3-a, b, j, m · 2023/43, 2024/26, 2024/32, 2024/48, 2025/31) — Tuzak: Dört/altı/sekiz kat değil; ihraçta %10 farkta GK 235'e göre gümrüklenmiş değer veya vergi katı cezası uygulanmaz.
 
-- ★ GK 241/1 usulsüzlük cezası her yıl yeniden değerleme oranında artar; sınavlarda esas alınan tutarlar: 2022: 235 TL, 2024: 828 TL, 2025: 1.191 TL. (GK 241/1-2 · 2022/65, 2024/26, 2025/32) — Tuzak: Kanun metnindeki 'altmış TL' güncel tutar değildir. ◇
+- ★ GK 241/1 usulsüzlük cezası her yıl yeniden değerleme oranında artar; sınavlarda esas alınan tutarlar: 2022: 235 TL, 2024: 828 TL, 2025: 1.191 TL, 2026: 1.494 TL, **2027: 1.909 TL** (GGT Seri No: 219, R.G. 10.12.2026). (GK 241/1-2 · 2022/65, 2024/26, 2025/32) — Tuzak: Kanun metnindeki 'altmış TL' güncel tutar değildir. ◇
 
 - ★ Usulsüzlük cezası dört kat: geçerli temsil yetkisi olmadan başkası adına gümrükte iş takibi (a) ve antrepodaki eşyanın izinsiz elleçlenmesi, ör. büyük kaplardan küçük kaplara aktarma (f). (GK 241/4-a, f · 2022/69, 2023/29) — Tuzak: İki, altı, sekiz kat değil; izinsiz elleçlemede GK 236 (izinsiz çıkarma/değiştirme) uygulanmaz.
 
@@ -223,7 +223,7 @@ Eğilim: son iki yılın (2024–2025) yıllık ortalaması ilk üç yılın ort
 
 - Gümrük vergileri alacağına bağlı İPC'lerin zamanaşımı bu vergilerin zamanaşımına tabidir: gümrük yükümlülüğünün doğduğu tarihten itibaren 3 yıl. (GK 231/2; Tahsilat Tebliği 9/1 · 2024/82) — Tuzak: Süre tebliğ tarihinden başlamaz; 1 veya 5 yıl değil.
 
-- Genel yönetim kapsamındaki kamu idarelerine 234'teki vergi kaybı cezaları uygulanmaz; bunun yerine 241/1 usulsüzlük cezası (2025 için 1.191 TL) verilir. (GK 234/4 · 2025/32) — Tuzak: Vergi farkının üç katı veya bunun %10'u (300 TL) hesaplanmaz.
+- Genel yönetim kapsamındaki kamu idarelerine 234'teki vergi kaybı cezaları uygulanmaz; bunun yerine 241/1 usulsüzlük cezası (2025 için 1.191 TL; **2027 için 1.909 TL**) verilir. (GK 234/4 · 2025/32) — Tuzak: Vergi farkının üç katı veya bunun %10'u (300 TL) hesaplanmaz.
 
 - İthali yasak (235/1-a) eşya yükümlü talebiyle otuz gün içinde mahrecine iade veya ilgili kurumun uygun görüşüyle doğrudan üçüncü ülkeye transit edilir; edilmezse terk edilir. (GK 235/4-a · 2025/43) — Tuzak: 7, 10, 15 veya 60 gün değil.
 
@@ -261,7 +261,7 @@ Eğilim: son iki yılın (2024–2025) yıllık ortalaması ilk üç yılın ort
 
 - Genelleştirilmiş Tercihler Sistemi çerçevesinde kullanılan menşe ispat belgesi Form A'dır. (2024/41) — Tuzak: A.TR, EUR.1 ve EUR-MED GTS belgesi değildir. ◇
 
-- Seri No 149'a göre menşe ispat belgelerinin seri numaralı basımı ve dağıtımı için TOBB ve TİM yetkilendirilmiştir. (Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No 149 — kaynakta yok · 2025/42) — Tuzak: TESK ve gümrük müşavirleri dernekleri yetkilendirilmemiştir. ◇
+- Seri No 149'a göre menşe ispat belgelerinin seri numaralı basımı ve dağıtımı için **TOBB, TESK ve TİM** yetkilendirilmiştir. (Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No 149 · GM 2022/S11, GMY 2025/S39) — Tuzak: Gümrük müşavirleri dernekleri yetkilendirilmemiştir. ◇
 
 - Menşe şahadetnamesinin sonradan ibrazı için beyannamenin tescil tarihinden itibaren altı aylık süre verilir. (GY 38/2 · 2025/48) — Tuzak: 1, 3, 9 veya 10 ay değil; altı ay.
 
@@ -479,6 +479,8 @@ Eğilim: son iki yılın (2024–2025) yıllık ortalaması ilk üç yılın ort
 
 - Otobüslerin standart depolarında muafen ithal edilecek yakıt 300 litreyi aşamaz; 550 litre TIR çekicilerinin sınırıdır. (2009/15481 Karar 96/1-a,ç · 2022/84) — Tuzak: 'Otobüslerde 550 litre' yanlıştır.
 
+> 🔥 **Çıkmış:** GMY 2022/S85
+
 - Şahsi eşya, kişisel eşyayı da kapsayan daha geniş kavramdır (ev eşyası, özel nakil vasıtaları, aile ihtiyaç eşyası); aile ünitesi karı-koca ve 18 yaşından küçük çocuklardır. (Soru + resmî cevap (2009/15481 Karar tanımları) · 2022/85) — Tuzak: 'Şahsi eşya ile kişisel eşyanın kapsamı aynıdır' yanlıştır. ◇
 
 - Yolcu beraberi hediyelik eşya muafiyeti toplam gerçek kıymeti 430 Avro'yu geçmeyen eşyaya uygulanır; 15 yaşından küçük yolcularda sınır 150 Avro'dur. (2009/15481 Karar 61/1 · 2022/86)
@@ -547,7 +549,7 @@ Eğilim: son iki yılın (2024–2025) yıllık ortalaması ilk üç yılın ort
 
 - Kanunen ödenmemesi gereken vergilerde (GK 211) geri verme veya kaldırma başvuru süresi vergilerin tebliğinden itibaren üç yıldır. (GK 211/2; GY 502/5 · 2022/89) — Tuzak: 'Başvuru süresi bir yıldır' yazılmıştı.
 
-- 250.000 TL'lik geri verme talebini değerlendirmeye ilgili gümrük müdürlüğü yetkilidir; güncel metinde gümrük müdürlüğü sınırı 4.730.000 TL'dir. (GY 500/1-a · 2022/90) — Tuzak: Bölge müdürlüğü veya Gümrükler Genel Müdürlüğü değil. — Not: Limitler her yıl yeniden değerleme oranında artırılır (GY 500/2).
+- 250.000 TL'lik geri verme talebini değerlendirmeye ilgili gümrük müdürlüğü yetkilidir; gümrük müdürlüğü sınırı 2026'da 4.730.000 TL iken **01.01.2027 itibarıyla 6.046.000 TL**'dir (Bölge Müdürlüğü: **60.587.000 TL**, GGT Seri No: 219). (GY 500/1-a · 2022/90) — Tuzak: Bölge müdürlüğü veya Gümrükler Genel Müdürlüğü değil. — Not: Limitler her yıl yeniden değerleme oranında artırılır (GY 500/2).
 
 - Vergiler ilgilinin kasten yaptığı tahrifat veya TPÖ'ye tabi eşyanın kıymetini kendi beyanıyla artırması sonucu ödenmişse geri verme veya kaldırma talepleri kabul edilmez. (GK 211/1 · 2023/76) — Tuzak: 'İlgilinin talebi üzerine gümrük idaresince geri verilebilir' ifadesi yanlıştı.
 
@@ -673,7 +675,7 @@ Eğilim: son iki yılın (2024–2025) yıllık ortalaması ilk üç yılın ort
 
 - Karar 62 kapsamı posta/kargo eşyasının kıymeti fatura, satış fişi veya ödeme belgesine göre, belge yoksa veya düşükse gümrük idaresince belirlenir; giriş yerine kadar nakliye kıymete eklenir. (2009/15481 Karar 63/3 · 2025/76) — Tuzak: 'Nakliye giderleri kıymete ilave edilmez' (III) yanlıştır; cevap I ve II. — Not: Kökteki '30 Avro'yu geçmeyen gerçek kişi gönderisi' hükmü güncel metinde yok: 62/1, 07.01.2026 tarihli Cumhurbaşkanı Kararı ile değişti (yürürlük 06.02.2026).
 
-- Tüzel kişiye posta/kargoyla gelen ticari mahiyetsiz 22 Avro'luk eşyada AB dışından gelişte %60, ÖTV (IV) listesi eşyasında ilave %20 tek ve maktu vergi alınır. (2009/15481 Karar 62/3, 62/1-b,c · 2025/78) — Tuzak: 150 Avro, %18/%20/%30 seçenekleri yanlıştır; AB'den doğrudan gelişte oran %30'dur. — Not: 62/1 07.01.2026 CK ile değişik (yürürlük 06.02.2026); oranlar (%30/%60/+%20) güncel metinde aynıdır.
+- Tüzel kişiye posta/kargoyla gelen ticari mahiyetsiz 22 Avro'luk eşyada AB dışından gelişte %60, ÖTV (IV) listesi eşyasında ilave %20 tek ve maktu vergi alınır. *(⚠️ 06.02.2026 itibarıyla Genelge 2022/9 md. 1.1-c tüzel kişi 22 Avro basitleştirilmiş beyanı yürürlükten kaldırılmıştır!)* (2009/15481 Karar 62/3, 62/1-b,c · 2025/78) — Tuzak: 150 Avro, %18/%20/%30 seçenekleri yanlıştır; AB'den doğrudan gelişte oran %30'dur. — Not: 62/1 07.01.2026 CK ile değişik (yürürlük 06.02.2026); oranlar (%30/%60/+%20) güncel metinde aynıdır.
 
 ## Tasfiye — 6 soru (↓ azalan)
 

@@ -2,7 +2,11 @@
 
 **Amaç, Kapsam ve Temel Tanımlar**
 
+> 🔥 **Çıkmış:** GMY 2023/S92
+
 **MADDE 1-** Bu Kanunun amacı, Türkiye Cumhuriyeti Gümrük Bölgesine giren ve çıkan eşyaya ve taşıt araçlarına uygulanacak gümrük kurallarını belirlemektir.
+
+> 🔥 **Çıkmış:** GMY 2023/S91
 
 **MADDE 2-** Türkiye Cumhuriyeti Gümrük Bölgesi, Türkiye Cumhuriyeti topraklarını kapsar. Türkiye kara suları, iç suları ve hava sahası gümrük bölgesine dahildir.
 
@@ -16,11 +20,15 @@ Bu Kanunda geçen Türkiye Gümrük Bölgesi ve Gümrük Bölgesi kavramları T�
 
 **1. "**Müsteşarlık" deyimi, Gümrük Müsteşarlığını;
 
+> 🔥 **Çıkmış:** GMY 2023/S66 · GMY 2023/S67
+
 **2.*** (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[2]*** a) "Gümrük idaresi veya idareleri" deyimi, gümrük mevzuatında belirtilen işlemlerin kısmen veya tamamen yerine getirildiği merkez veya taşra teşkilatındaki hiyerarşik yönetim birimlerinin tamamını;
 
 b) "Giriş gümrük idaresi" deyimi, eşyanın Türkiye Gümrük Bölgesine getirildiği ve risk analizine dayalı giriş kontrolüne tabi tutularak geciktirilmeksizin sevk işlemlerinin yapıldığı gümrük idaresini;
 
 c) "İthalat gümrük idaresi" deyimi, Türkiye Gümrük Bölgesine getirilen eşyanın risk analizine dayalı kontrolleri de dâhil olmak üzere gümrükçe onaylanmış bir işlem ve kullanıma tabi tutulmasına ilişkin işlemlerinin yerine getirildiği gümrük idaresini;
+
+> 🔥 **Çıkmış:** GMY 2024/S47
 
 d) "İhracat gümrük idaresi" deyimi, Türkiye Gümrük Bölgesini terk edecek eşyanın risk analizine dayalı kontrolleri de dâhil olmak üzere gümrükçe onaylanmış bir işlem ve kullanıma tabi tutulmasına ilişkin işlemlerinin yerine getirildiği gümrük idaresini;
 
@@ -40,7 +48,11 @@ b) Bu bölgede kayıtlı işyeri, kanuni iş merkezi veya şubesi bulunan bütü
 
 b) "Serbest dolaşımda bulunmayan eşya" deyimi, serbest dolaşımda bulunan eşya dışında kalan eşya ile transit hükümleri saklı kalmak üzere Türkiye Gümrük Bölgesini fiilen terk eden eşyayı;
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S71 · GMY 2026/S36
+
 **7. "**Gümrük statüsü" deyimi, eşyanın Türkiye Gümrük Bölgesinde serbest dolaşıma girmiş olup olmadığı yönünden durumunu;
+
+> 🔥🔥 **Çıkmış:** GM 2021/S72 · GMY 2022/S41 · GMY 2025/S23
 
 **8.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)*[5]* *a) "Gümrük vergileri" deyimi, ilgili mevzuat uyarınca eşyaya uygulanan ithalat vergilerinin ya da ihracat vergilerinin tümünü;
 
@@ -58,11 +70,15 @@ a) Eşyanın ihracatında ödenecek gümrük vergisi ile diğer eş etkili vergi
 
 b) Tarım politikası veya tarım ürünlerinin işlenmesi sonucu elde edilen bazı ürünlere uygulanan özel düzenlemeler çerçevesinde ihracatta alınacak vergileri ve diğer mali yükleri;
 
+> 🔥 **Çıkmış:** GMY 2023/S75
+
 **11. "**Yükümlü" deyimi, gümrük yükümlülüğünü[8] yerine getirmekle sorumlu bütün kişileri;
 
 **12. "**Gümrük gözetimi" deyimi, gümrük mevzuatına ve gereken hallerde gümrük gözetimi altındaki eşyaya uygulanacak diğer hükümlere uyulmasını sağlamak üzere gümrük idareleri tarafından genel olarak uygulanan işlemleri;
 
 **13.** "Gümrük kontrolü" deyimi, Türkiye Gümrük Bölgesi ile diğer ülkeler arasında taşınan eşyanın giriş, çıkış, transit, nakil ve nihai kullanımını ve serbest dolaşımda bulunmayan eşyanın durumunu düzenleyen gümrük mevzuatı ve diğer mevzuatın doğru uygulanmasını sağlamak için gümrük idareleri tarafından yürütülen; eşyanın muayenesi, beyanname verileri ile elektronik veya yazılı belgelerin varlığının ve gerçekliğinin doğrulanması, işletmelerin hesap ve diğer kayıtlarının incelenmesi, taşıma araçlarının kontrolü, bagajların ve kişilerin yanlarında ya da üstlerinde taşıdıkları diğer eşyanın kontrolü ile resmi araştırmalar ve diğer benzeri uygulamaları;*(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[9]***
+
+> 🔥🔥🔥 **Çıkmış:** GMY 2022/S31 · GMY 2023/S31 · GMY 2024/S93 · GMY 2026/S32
 
 **14. "**Eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması" deyimi, eşyanın,
 
@@ -75,6 +91,8 @@ c) Türkiye Gümrük Bölgesi dışına yeniden ihracını,
 d) İmhasını,
 
 e) Gümrüğe terk edilmesini;
+
+> 🔥🔥🔥 **Çıkmış:** GMY 2021/S26 · GMY 2022/S28 · GMY 2023/S63 · GMY 2026/S89
 
 **15.** "Gümrük rejimi" deyimi,
 
@@ -94,6 +112,8 @@ g) Hariçte işleme rejimini,
 
 h) İhracat rejimini;
 
+> 🔥 **Çıkmış:** GMY 2023/S84
+
 **16. "**Gümrük beyanı" deyimi, belirlenen usul ve esaslar çerçevesinde eşyanın bir gümrük rejimine tabi tutulması talebinde bulunulmasını;
 
 **17. "**Beyan sahibi" deyimi, kendi adına beyanda bulunan kişiyi veya adına beyanda bulunulan kişiyi;
@@ -112,6 +132,8 @@ b) "Asıl sorumlu" deyimi, transit rejiminde rejim hak sahibini; *Tasarruflu Yaz
 
 **23.** "Eşya" deyimi, her türlü madde, ürün ve değeri;
 
+> 🔥 **Çıkmış:** GM 2021/S13
+
 **24.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir) *"Risk" deyimi, Türkiye Gümrük Bölgesi ve diğer ülkeler arasında taşınan eşyanın giriş, çıkış, transit, nakil ve nihai kullanımına ve serbest dolaşımda bulunmayan eşyaya ilişkin olarak,
 
 a) Ulusal ya da uluslararası düzeyde alınmış önlemlerin doğru bir şekilde uygulanmasını engelleyen,
@@ -122,7 +144,11 @@ c) Ülkenin güvenlik ve emniyetine, kamu güvenliği ve kamu sağlığına, çe
 
 bir olayın ortaya çıkma ihtimalini;
 
+> 🔥 **Çıkmış:** GM 2021/S2
+
 **25.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir) *"Risk yönetimi" deyimi, riskin sistematik olarak tanımlanması ve riskin en aza indirilmesi için gerekli olan tüm önlemlerin uygulanması amacıyla ulusal ve uluslararası kaynak ve stratejilere dayanılarak veri ve bilgi toplanmasını, risk analizi ve değerlendirilmesini, alınacak önlemlerin belirlenmesini ve uygulanmasını, bu sürecin işleyiş ve sonuçlarının düzenli olarak izlenmesi ve gözden geçirilmesini;
+
+> 🔥🔥 **Çıkmış:** GM 2026/S40 · GMY 2023/S45 · GMY 2025/S22
 
 **26. **"Gümrüklenmiş değer" deyimi, Uluslararası  Sözleşmesine göre belirlenecek; ithal eşyası için eşyanın CIF kıymeti ile gümrük vergileri toplamını, ihraç eşyası için FOB kıymeti ile gümrük vergileri toplamını;* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile eklenmiştir)*
 
@@ -189,6 +215,8 @@ k) İhracata bağlı önlemlerden yararlanan tarım ürünü: Herhangi bir işle
 l) Kanun: 27/10/1999 tarihli ve 4458 sayılı Gümrük Kanununu,
 
 m) Risk analizi: Tanımlanmış risklerin ne kadar sıklıkla ortaya çıkabileceğinin ve bunların sonuçlarının büyüklüğünün belirlenmesi için mevcut bilginin sistematik kullanımını,
+
+> 🔥🔥 **Çıkmış:** GMY 2023/S36 · GMY 2026/S33
 
 n) Ticaret politikası önlemleri: Gözetim, korunma önlemleri, miktar kısıtlamaları ve ithalat veya ihracat yasaklamaları gibi eşyanın ithal ve ihracı ile ilgili hükümlerle belirlenmiş tarife dışı önlemleri, *(İthalat Rejim Kararındaki tanım *
 

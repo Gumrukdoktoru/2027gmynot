@@ -1,5 +1,7 @@
 **SONRADAN KONTROL VE RİSKLİ İŞLEMLERİN KONTROLÜ YÖNETMELİĞİ**
 
+> ⚠️ **[04.12.2026 / 33450 R.G. Yönetmelik Değişikliği]:** Genel Müdürlük adı **Ticaret Araştırmaları ve Risk Değerlendirme Genel Müdürlüğü**, komisyon **Sonradan Kontrol Komisyonu** (yılda en az 1 kez toplanır) oldu. **İleri veri analitiği** (yapay zekâ / makine öğrenmesi) ve **ikincil kontrol** tanımları eklendi. **Kritik sınav noktası:** İleri veri analitiğiyle sonradan kontrole seçilen firmalarda denetim bildiriminden nihai bilgilendirmeye kadar geçen süre **GK 234 ve 235 bakımından gümrük idaresince tespit sayılır** (kendiliğinden bildirim indirimi uygulanamaz). Birim görüşü 1 ay, bölge müdürlüğü işlemi 3 ay, zamanaşımına 4 aydan az kalan tespitlerde cevaplı rapor düzenlenir.
+
 * *
 
 **Amaç**

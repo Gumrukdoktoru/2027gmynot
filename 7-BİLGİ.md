@@ -18,9 +18,13 @@ b) Bağlayıcı menşe bilgisi için, beyan edilecek eşya ve menşe kazanımı 
 
 Kanıtlamak zorundadır.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S86 · GMY 2023/S87 · GMY 2026/S55
+
 **4. **Bağlayıcı tarife bilgisi veriliş tarihinden itibaren altı yıl; bağlayıcı menşe bilgisi veriliş tarihinden itibaren üç yıl geçerlidir. Talep edenin verdiği yanlış veya eksik bilgiye dayanan bağlayıcı bilgi iptal edilir.
 
 **5. **Bağlayıcı tarife bilgisi aşağıdaki durumlarda geçerliliğini kaybeder:
+
+> 🔥 **Çıkmış:** GMY 2025/S47
 
 a) Türk Gümrük Tarife Cetvelinde değişiklik yapılması ve verilen bilginin söz konusu değişiklikle getirilen hükümlere uymaması,
 
@@ -29,6 +33,8 @@ b) Dünya Gümrük Örgütünün uymakla yükümlü bulunduğumuz nomanklatür, 
 c) Bağlayıcı tarife bilgisinin iptal edildiğinin veya değiştirildiğinin bilgi verilen kişiye tebliğ edilmesi.
 
 Bu fıkranın (a) ve (b) bentlerinde belirtilen hallerde bağlayıcı tarife bilgisinin geçerliliğini kaybetme tarihi, söz konusu değişikliklerin Resmi Gazetede yayımı tarihidir.
+
+> 🔥 **Çıkmış:** GM 2021/S16
 
 **6. **Bağlayıcı menşe bilgisi aşağıdaki durumlarda geçerliliğini kaybeder:
 
@@ -55,6 +61,8 @@ c) Belgelerin, söz konusu tarife veya menşe bilgisine istinaden verilmiş olma
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 28 - **(1) Bağlayıcı Tarife Bilgisi, eşyanın Türk Gümrük Tarife Cetvelinde sınıflandırılmasına ilişkin olarak, kişinin yazılı talebi üzerine Müsteşarlıkça veya Müsteşarlık tarafından yetkilendirilmiş gümrük ve muhafaza başmüdürlüklerince verilen idari karardır.
 
 (2) Bağlayıcı Tarife Bilgisi başvurusu,  yer alan Bağlayıcı Tarife Bilgisi Başvuru Formu ile yapılır. Bağlayıcı Tarife Bilgisi başvurularının sadece bir kalem eşya için yapılması gerekir. Bir kalem eşya deyiminden Türk Gümrük Tarife Cetvelinde aynı tarife pozisyonu alt açılımında bulunan ve aynı yasal ya da tercihli vergi oranına tabi olan eşya anlaşılır.
+
+> 🔥 **Çıkmış:** GMY 2022/S71
 
 (3) Bağlayıcı Tarife Bilgisi başvurularının aşağıdaki bilgi ve belgeleri içermesi zorunludur:
 
@@ -102,6 +110,8 @@ b ) Başvuran kişinin hak sahibi olmaması durumunda başvuranın adı, soyadı
 
 c) Menşein belirlenmesine esas olan mevzuat,
 
+> 🔥 **Çıkmış:** GMY 2021/S38
+
 ç) Eşyanın tarife pozisyonu,
 
 d) Eşyanın ayrıntılı tanımı,
@@ -129,6 +139,8 @@ h) İmalat sürecinin tanımlanmasını sağlamaya yönelik olarak, eşyanın ve
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 30 - **(1) Gizli nitelikli bilgiler, bu bilgilerin edinilmesini gerektiren işlemlerle doğrudan ilgili olması koşuluyla ve bu işlemlerle sınırlı olarak kullanılır.
 
 (2) Kendi görev ve yetki alanları ile ilgili olması kaydıyla, Müsteşarlık ilgili kurum ve kuruluşlarla konu, amaç, tarafların yükümlülükleri ve süresi gibi hususların yer alacağı bir protokol kapsamında veri değişiminde bulunabilir. Bu verilerin yetkisi olmayan kişi, kurum veya kuruluşların eline geçmemesi için protokol yapılan kurum ve kuruluşlar tarafından gerekli tüm tedbirler alınır. Piyasa gözetimi ve denetimine yönelik veri değişim talebinin karşılanmasında, ilgili kurumların ithalat denetimlerinin azaltılması ve hızlandırılması dikkate alınır.
+
+> 🔥 **Çıkmış:** GM 2021/S3
 
 (3) Gümrük işlemleriyle ve bu işlemlerin denetimiyle görevli memurlar, görevleri dolayısıyla yükümlünün kendisine ve yükümlüyle ilgili olanların şahıslarına, işlem ve hesap durumlarına, işlerine, işletmelerine, mal varlıklarına, mesleklerine ilişkin olarak öğrendikleri sırları ve gizli kalması gereken diğer hususları açıklayamaz ve bunları kendilerinin veya üçüncü kişilerin yararına kullanamaz. Bu yasak yukarıda belirtilen kişilerin görevlerinden ayrılmalarından sonra da devam eder.
 
@@ -201,6 +213,8 @@ ifade eder.
 **Yetki**
 
 **MADDE 4 -** (1) BTB, eşyanın Gümrük Tarife Cetvelinde sınıflandırılmasına ilişkin olarak, kişinin yazılı veya elektronik talebi üzerine Bakanlık (Gümrükler Genel Müdürlüğü) veya Bakanlık tarafından yetkilendirilmiş Gümrük ve Ticaret Bölge Müdürlüklerince verilen idari karardır.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S84 · GMY 2025/S46
 
 (2) BTB, İstanbul, Ege, Orta Anadolu, Orta Akdeniz, Doğu Marmara ve Uludağ Gümrük ve Ticaret Bölge Müdürlüklerince düzenlenir.
 
@@ -379,6 +393,8 @@ durumlarında geçerliliğini yitirir.
 (2) Talep edenin verdiği yanlış ve eksik bilgiye dayanan BTB iptal edilir.
 
 **Geçersizlik ve iptalin başlangıcı**
+
+> 🔥 **Çıkmış:** GMY 2025/S29
 
 **MADDE 20 - **(1) BTB, 19 uncu maddenin birinci fıkrasının (a) ve (b) bentlerinde belirtilen durumlarda, söz konusu değişikliklerin Resmî Gazete'de yayımlandığı, (c) bendinde belirtilen durumlarda ise iptal ya da değişiklik kararının ilgiliye tebliği tarihinden itibaren geçerliliğini yitirir.
 

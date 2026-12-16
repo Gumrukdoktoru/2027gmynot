@@ -1,3 +1,5 @@
+> ⚠️ **[27.11.2026 / 33443 R.G. — CB Kararı 12025]:** AB–Türkiye Gümrük İşbirliği Komitesinin 16.07.2026 tarihli **1/2026 sayılı YYS (AEO) Karşılıklı Tanıma Kararı** onaylandı (uygulama karşılıklı bildirimi izleyen ayın ilk günü; YYS E-Başvuru Sisteminde veri paylaşım onayı gerekir; muayenede öncelik ve risk analizinde olumlu unsur sağlar).
+
 **BİRİNCİ KİTAP**
 
 **Genel Hükümler**
@@ -138,7 +140,11 @@ ifade eder.
 
 **(1) ****YYS'nin**** temel koşulları**
 
+> 🔥 **Çıkmış:** GMY 2025/S88
+
 Aşağıdaki koşulları sağlayan gerçek veya tüzel kişilere yetkilendirilmiş yükümlü statüsü tanınır:
+
+> 🔥 **Çıkmış:** GMY 2022/S93
 
 **5 inci madde [Güvenilirlik koşulu]**
 
@@ -147,6 +153,8 @@ Aşağıdaki koşulları sağlayan gerçek veya tüzel kişilere yetkilendirilmi
 **7 ****nci**** madde [Mali yeterlilik koşulu]**
 
 **8 inci madde [Emniyet ve güvenlik koşulu]**
+
+> 🔥 **Çıkmış:** GMY 2021/S25
 
 Gümrük mevzuatına göre **serbest bölgeler dâhil Türkiye Gümrük Bölgesinde yerleşik olmak,**
 
@@ -354,7 +362,11 @@ a) **Eksik beyan usulü**
 
 b) **Kısmi teminat uygulaması**
 
+> 🔥 **Çıkmış:** GM 2023/S70
+
 **(8) Talep ve ek koşullarla yararlanılabilecek basitleştirilmiş uygulamalar**
+
+> 🔥 **Çıkmış:** GM 2022/S7
 
 Yetkilendirilmiş yükümlü statüsü sahiplerinin aşağıdaki uygulamalardan faydalanmalarına;
 
@@ -1432,9 +1444,13 @@ ibraz edilir.
 
 **(1) Genel başvuru yeri**
 
+> 🔥 **Çıkmış:** GM 2024/S95
+
 Başvurular, **Ek-20'de yer alan tabloya göre belirlenecek yetkili bölge müdürlüğüne** yapılır.
 
 **(2) Kamu kurum ve kuruluşlarının başvuru yeri**
+
+> 🔥 **Çıkmış:** GMY 2025/S86
 
 Aşağıdakilerin yetkilendirilmiş yükümlü sertifikası başvuruları **Orta Anadolu Gümrük ve Dış Ticaret Bölge Müdürlüğüne** yapılır:
 
@@ -2102,6 +2118,8 @@ Yetkilendirilmiş yükümlü sertifikası, **düzenlendiği tarihten sonraki ilk
 
 **(2) Geçerlilik süresi**
 
+> 🔥 **Çıkmış:** GMY 2024/S76
+
 **154 ilâ ****156 ****ncı**** madde hükümleri [Sertifikanın askıya alınması, geri alınması ve iptaline ilişkin hükümler]** saklı kalmak kaydıyla;
 
 yetkilendirilmiş yükümlü sertifikası **süresiz olarak geçerlidir.**
@@ -2700,6 +2718,8 @@ Bu tesisler **13/8 [Sonradan eklenecek tesislere ilişkin değerlendirme]** uyar
 
 **(1) Sonradan temin edilebilecek belgeler**
 
+> 🔥 **Çıkmış:** GM 2023/S43
+
 Sertifika sahibi kişilerce, **Gümrük Yönetmeliğinin 143, 154 ve ****163 üncü**** maddelerinde belirtilen koşullar saklı kalmak kaydıyla**, aşağıdaki belgelerden bir veya daha fazlası **beyannamenin tescilinden sonra temin edilmek üzere** beyanda bulunulabilir:
 
 a) **Fatura**
@@ -3141,6 +3161,8 @@ Ancak ihlale konu beyannamelerin **her biri için ayrı ayrı Kanunun 241/1 hük
 **MADDE 27**
 
 **(1) Kısmi teminat oranı**
+
+> 🔥 **Çıkmış:** GMY 2021/S82
 
 Aşağıdaki rejimlere tabi tutulan eşya için teminat alınmasının öngörüldüğü durumlarda;
 
@@ -6218,6 +6240,8 @@ izin verilebilir.
 
 **b)** Başvuru yılından bir önceki takvim yılı veya başvurunun yapıldığı ayın ilk gününden geriye dönük **1 yıl içerisinde**, aşağıdaki koşullardan **en az birini** sağlamak:
 
+> 🔥 **Çıkmış:** GM 2024/S96
+
 **1)** En az **500 transit beyannamesi (TIR Karnesi dâhil)** kapsamında eşya transit etmiş olmak.
 
 **2)** En az **300'ü transit beyanı (TIR Karnesi dâhil)** olmak kaydıyla toplam **500 transit beyanı ve özet beyan** kapsamında işlem yapmış olmak.
@@ -6799,6 +6823,8 @@ Başvurunun yapıldığı bölge müdürlüğünce **başvuru sahibine bildirimd
 İlişkili olduğu **transit beyanı ve eklerindeki bilgilerle karşılaştırılarak kontrol edilir.**
 
 Ardından güvenli depolama alanına alınır.
+
+> 🔥 **Çıkmış:** GM 2023/S42
 
 Giriş kayıtları asgari olarak şunları içerir:
 
@@ -8329,6 +8355,8 @@ Bu taşımalar;
 **MADDE 123**
 
 **(1) Teminat — 500.000 Avro**
+
+> 🔥 **Çıkmış:** GM 2025/S92
 
 İthalatta yerinde gümrükleme izninin kullanılabilmesi için;
 
@@ -10546,6 +10574,8 @@ Ancak diğer mevzuat hükümleri saklı kalmak kaydıyla **her bir aykırılık 
 
 **(1) Sağlanabilecek kolaylıklar**
 
+> 🔥 **Çıkmış:** GM 2026/S11
+
 Yetkilendirilmiş yükümlü statüsü sahibi kişilere aşağıdaki **emniyet ve güvenlik kontrollerine ilişkin kolaylıklardan yararlanma izni** verilebilir:
 
 **a)** Azaltılmış zorunlu bilgilerden oluşan **özet beyan verme kolaylığı.**
@@ -11102,6 +11132,8 @@ sertifika, sertifika kapsamındaki **tüm hak ve yetkilerle birlikte süresiz ol
 
 **(1) İptal halleri**
 
+> 🔥 **Çıkmış:** GM 2025/S90
+
 Sertifika aşağıdaki hallerde, sertifikayı düzenleyen Bölge Müdürlüğünce **iptal edilir:**
 
 **a)** Sertifikanın;
@@ -11328,6 +11360,8 @@ gümrük idaresince ibrazı istendiğinde sunulmak üzere **firma bünyesinde sa
 
 **6/1-(a) ilâ (h) bentleri ile 8 inci maddede sayılanlar dışında kalan ön incelemeye konu koşulların tamamının** karşılanıp karşılanmadığı;
 
+> 🔥 **Çıkmış:** GMY 2025/S87
+
 sertifikanın düzenlendiği tarihten itibaren **her 5 yılda bir** sertifikayı düzenleyen Bölge Müdürlüğünce ön izlemeye tabi tutulur.
 
 Ön izleme;
@@ -11487,6 +11521,8 @@ uyarınca işlem yapılır.
 **(1) Yerinde izleme — Her 5 yılda bir**
 
 **13/2 ve 13/6'da yer alan yerinde incelemeye konu koşulların** karşılanıp karşılanmadığı;
+
+> 🔥 **Çıkmış:** GMY 2026/S74
 
 sertifikanın düzenlendiği tarihten itibaren **her 5 yılda bir**, sonradan kontrol yetkilisi tarafından sertifika sahibinin tesislerinde gerçekleştirilecek **yerinde izleme ile tespit edilir.**
 

@@ -10,6 +10,8 @@ Ancak, gümrük idareleri tarafından bu süreye uyulması mümkün değilse, be
 
 **4.** Alınan kararlar gümrük idareleri tarafından derhal uygulanır. *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)*
 
+> 🔥 **Çıkmış:** GM 2021/S1
+
 **GÜMRÜK KANUNU ****MADDE 7- 1. **Gümrük idaresinin** **ilgilinin lehine olan kararları aşağıdaki hallerin bir arada bulunması durumunda* *iptal edilir.
 
 a) Kararın yanlış veya eksik bilgilere dayanılarak verilmesi halinde,

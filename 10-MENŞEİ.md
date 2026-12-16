@@ -1,5 +1,7 @@
 **Eşyanın Tercihli Olmayan Menşei**
 
+> 🔥 **Çıkmış:** GMY 2024/S68
+
 **MADDE 17- **Eşyanın tercihli olmayan menşei;
 
 a) 15 inci maddenin 3 üncü fıkrasının (d) ve (e) bentlerinde öngörülen uygulamalar hariç olmak üzere, Türk Gümrük Tarifesinin uygulanması,
@@ -12,6 +14,8 @@ Amaçları ile bu Kanunun 18 ila 21 inci maddelerindeki hükümler çerçevesind
 
 **MADDE 18****- l. **Tümüyle bir ülkede elde edilen veya üretilen eşya, o ülke menşelidir.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S64 · GMY 2025/S38
+
 **2.** Tümüyle bir ülkede elde edilen veya üretilen eşya ifadesinden;
 
 a) O ülkede çıkartılan madencilik ürünleri,
@@ -23,6 +27,8 @@ c) O ülkede doğan ve yetiştirilen canlı hayvanlar,
 d) O ülkede yetiştirilen canlı hayvanlardan elde edilen ürünler,
 
 e) O ülkede tutulan ve avlanan balıkçılık ve avcılık ürünleri,
+
+> 🔥 **Çıkmış:** GMY 2024/S33
 
 f) O ülkede kayıtlı veya tescilli olup, o ülkenin bandırasını taşıyan araçlar tarafından herhangi bir ülkenin kara suları dışındaki denizlerden çıkartılan av ürünleri ve diğer deniz ürünleri,
 
@@ -38,6 +44,8 @@ Anlaşılır.
 
 **3. **2 nci fıkranın uygulanmasında ülke ifadesi o ülkenin kara sularını da kapsar.
 
+> 🔥 **Çıkmış:** GMY 2024/S34
+
 **MADDE 19-** Üretimi birden fazla ülkede gerçekleştirilen eşyanın bir ülke menşeli sayılabilmesi için, o ülkede yeni bir ürün imal edilmesi veya imalatın önemli bir aşamasının ve ekonomik yönden gerekli görülen en son esaslı işçilik ve eylemin o ülkede bu amaçla donatılmış işletmelerde yapılması gerekir.
 
 **MADDE 20- **Esas amacının, Türkiye tarafından belirli ülkelerin eşyasına uygulanan hükümleri aşmak olduğu tespit edilen veya yapılan araştırma sonucunda hakkında bu yönde bir kanaat oluşan bir işçilik veya işlemle üretilmiş eşya, 19 uncu maddeye dayanılarak o ülke menşeli sayılmaz.
@@ -52,9 +60,15 @@ Anlaşılır.
 
 **MADDE 205 -** (1) Eşyanın serbest dolaşıma girişinde, o tarihte yürürlükte bulunan ticaret politikası  ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere ilişkin mevzuat ile konulmuş hükümler de uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2026/S35
+
 (2) Bu maddede bahsi geçen önlemlerin, ilave gümrük vergisinin veya diğer mali yükümlülüklerin uygulanmasında serbest dolaşıma giriş beyannamesinin tescil tarihi esas alınır. Önlem kararının düzenlenecek bir belgeye istinaden uygulanması durumunda, gümrük beyannamesinin tescil tarihi itibariyle geçerlilik süresi sona eren belgeler kabul edilmez.
 
+> 🔥 **Çıkmış:** GM 2024/S43
+
 (3) Serbest dolaşıma girişte, ticaret politikası önlemlerine, ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyanın menşei, menşe şahadetnamesi ile ispat olunur. Menşe şahadetnamesi, eşyanın serbest dolaşıma girişine ilişkin beyanname ekinde ibraz edilir.
+
+> 🔥 **Çıkmış:** GM 2025/S35
 
 (4) Bu maddede bahsi geçen önlemlere, ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyadan;
 
@@ -65,6 +79,8 @@ b) Serbest ticaret anlaşmaları veya Genelleştirilmiş Tercihler Sistemi çer�
 c) Doğrudan ticaret politikası önleminin uygulandığı ülkeden ithal edilen veya ticaret politikası önlemi, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülük uygulanan ülke menşeli olduğu beyan edilen eşyanın serbest dolaşıma girişinde,
 
 ç) Türkiye ile AB arasında gümrük birliği tesis eden 1/95 sayılı Ortaklık Konseyi  ticaret politikası  ilişkin  maddesi hükümleri saklı kalmak üzere, AB'ye üye ülkelerden A.TR Dolaşım Belgesi eşliğinde gelen eşyanın serbest dolaşıma girişinde,
+
+> 🔥 **Çıkmış:** GM 2023/S45
 
 menşe şahadetnamesi aranmaz. Ancak, (c) bendinin istisnası olarak, eşyanın aynı zamanda birden fazla ticaret politikası önlemi, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi olması ya da aynı düzenleme kapsamında ülkesine göre farklı oranların belirlenmiş olması durumunda menşe şahadetnamesi aranır. Menşe şahadetnamesi ibraz edilmemesi halinde, tahsil edilmesi gerekenlerden en yüksek tutarlar esas alınarak işlem yapılır.* (Son iki cümle 01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
 
@@ -78,17 +94,25 @@ menşe şahadetnamesi aranmaz. Ancak, (c) bendinin istisnası olarak, eşyanın 
 
 **Menşe ülkenin belirlenmesi**
 
+> 🔥 **Çıkmış:** GMY 2024/S34
+
 **MADDE ****33 -**** **(1) Eşyanın başka bir ülkede değişiklik ve işlem görmesi veya üretimin birden fazla ülkede gerçekleştirilmesi halinde bir ülke menşeli sayılabilmesi için, o ülkede yeni bir ürün imal edilmesi veya imalatın önemli bir aşamasının ve ekonomik yönden gerekli görülen en son esaslı işçilik ve eylemin o ülkede bu amaçla donatılmış işletmelerde** **yapılması gerekir.
 
 **Tekstil ürünlerinde ****menşenin**** belirlenmesi**
 
+> 🔥🔥 **Çıkmış:** GM 2022/S24 · GM 2024/S6 · GM 2026/S70
+
 **MADDE ****34 -**** **(1) Birden fazla ülkede menşeli olmayan girdiler kullanılarak gördüğü işçilik ve işlem sonucunda elde edilen ve Türk Gümrük Tarife Cetvelinin XI nci bölümünde yer alan tekstil ürünlerinin o ülke menşeli sayılabilmesi için, nihai ürünün üretiminde kullanılan ve menşeli olmayan girdilerin sınıflandırıldığı pozisyondan başka bir pozisyonda sınıflandırılması gerekir. Ancak, ek-5'te yer alan listedeki tekstil ürünlerinde, pozisyon değişikliği olup olmadığına bakılmaksızın listenin üçüncü sütununda belirtilen işlemlerin gerçekleştirilmiş olması şartı aranır. Listede yer alan ürünler için üçüncü sütunda belirtilen işlem gerçekleşmediği sürece pozisyon değişikliği olsa dahi elde edilen ürün menşe kazanmaz.
+
+> 🔥🔥 **Çıkmış:** GMY 2025/S33 · GMY 2026/S37
 
 (2) Aşağıdaki işlemler, birinci fıkrada belirtilen koşulların sağlanıp sağlanmadığına bakılmaksızın eşyanın menşe kazanması için yetersiz işçilik veya işlem olarak kabul edilir:
 
 a) Nakliyat ve depolama süresince eşyanın iyi şartlarda muhafazasını sağlamaya yönelik; havalandırma, yayma, kurutma, hasar gören parçaların atılması ve benzeri koruyucu işlemler,
 
 b) Tozun giderilmesi, eleme ya da kalburdan geçirme, sıraya koyma, tasnifleme, maddelerden setler oluşturma dahil eşleştirme, yıkama ve kesmeden oluşan basit işlemler,
+
+> 🔥 **Çıkmış:** GMY 2025/S41
 
 c) Ambalaj değişikliği, ambalajların ayrılması ve birleştirilmesi, basit torbalama, sandıklama, kutulama, karton veya tahta üzerine yerleştirme ve tüm diğer basit ambalajlama işlemleri,
 
@@ -140,7 +164,11 @@ ifade eder.
 
 **Menşe şahadetnamesi aranılacak haller **
 
+> 🔥 **Çıkmış:** GMY 2024/S38
+
 **MADDE 38 - **(1)  maddenin dördüncü fıkrası hükümleri saklı kalmak kaydıyla menşe esaslı ticaret politikası  ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyanın serbest dolaşıma girişinde önlemin, ilave gümrük vergisinin veya mali yükümlülüklerin uygulanmaması için eşyanın söz konusu uygulamalara tabi ülke menşeli olmadığını veya başka bir ülkede gördüğü değişiklik ve işlemler dolayısıyla o ülke menşeli sayılmaması gerektiğini veya İthalat Rejimi Kararı eki listelerde Dünya Ticaret Örgütü üyesi olmayan ülkeler için öngörülen gümrük vergisi oranının aynı listelerde yer alan Diğer Ülkeler sütununda gösterilen gümrük vergisi oranından daha yüksek bir oranda belirlenmiş olması halinde eşyanın Dünya Ticaret Örgütü üyesi ülke menşeli olduğunu tevsik etmek üzere menşe ülkenin veya ihracatçı ülkenin yetkili makamlarınca düzenlenmiş olan menşe şahadetnamesi ibraz edilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S42
 
 (2) Menşe şahadetnamesinin sonradan ibraz edileceğinin serbest dolaşıma giriş beyannamesinde belirtilmesi veya ibraz edilen menşe şahadetnamesinin şekil veya muhteva itibarıyla yanlış veya eksik bilgi taşıması nedeniyle gümrük idaresince kabul edilmemesi halinde; İthalat Rejimi Kararı eki listelerde Dünya Ticaret Örgütü üyesi olmayan ülkeler için uygulanan yüksek oranda vergiden kaynaklanan gümrük vergisi farkı, menşe esaslı ticaret politikası önlemleri, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülükler nakit teminata bağlanmak suretiyle usulüne uygun bir menşe şahadetnamesi ibrazı için beyannamenin tescil tarihinden itibaren altı aylık süre verilir. Mücbir sebep halleri saklı kalmak ve bitiminden önce başvurmak kaydıyla bu süre gümrük idare amirince en fazla otuz gün uzatılabilir. Süresi içinde usulüne uygun olarak düzenlenmiş menşe şahadetnamesinin ibrazı halinde alınan teminat iade edilir. Menşe şahadetnamesinin kabul edilmemesi halinde ise alınan teminat irat kaydedilir.
 
@@ -156,7 +184,11 @@ ifade eder.
 
 **Menşe şahadetnamesinde bulunacak bilgiler**
 
+> 🔥🔥 **Çıkmış:** GMY 2024/S29 · GMY 2026/S42
+
 **MADDE ****40 -**** **(1) Menşe şahadetnamesi, ürünün teşhis edilmesini sağlamak üzere gerekli tüm ayrıntıları taşır. Buna göre, menşe şahadetnamelerinde aşağıda yazılı bilgilerin bulunması zorunludur:
+
+> 🔥 **Çıkmış:** GMY 2025/S35
 
 a) Eşyayı gönderenin adı, soyadı, *(31.03.2010 tarih ve 27538 sayılı R.G. ile değişik)*
 
@@ -177,6 +209,8 @@ e) Menşe şahadetnamesi eşyanın o ülkede gördüğü değişiklik ve işleml
 (4) Birinci fıkrada belirtilen bilgileri içeren menşe şahadetnamelerinin ibrazına rağmen şüphe durumunda ek kanıtları isteme konusunda gümrük idareleri yetkilidir.
 
 **Menşe şahadetnamelerinin incelenmesi ve sonradan kontrolü**
+
+> 🔥 **Çıkmış:** GM 2021/S21
 
 **MADDE ****41 -**** **(1) Gümrük idarelerine ibraz olunan menşe şahadetnamelerinde yer alan bilgilerin gerçeğe aykırı olduğu yönünde şüphe veya ihbar bulunması halinde, gümrük idaresince eşya, eşyanın orijinal ambalajı, markası ve patenti gibi hususlarda inceleme yapılır. İnceleme sonucunda şahadetnamenin sıhhati konusunda bir aykırılığın tespiti halinde duruma göre  sayılı Kaçakçılıkla Mücadele Kanunu hükümleri uygulanır.
 

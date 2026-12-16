@@ -2,6 +2,8 @@
 
 Transit taşımacılık yapan veya arızi olarak beyanda bulunan kişiler hariç olmak üzere, temsilci Türkiye Gümrük Bölgesinde yerleşik bulunan kişilerdir.
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S22 · GMY 2022/S79
+
 Temsil, doğrudan veya dolaylı olabilir. Temsilci, doğrudan temsil durumunda başkasının adına ve hesabına  hareket eder. Dolaylı temsil durumunda ise kendi adına, ancak başkasının hesabına hareket eder. Temsilci, temsil edilen kişi namına hareket ettiğini beyan etmek, temsilin doğrudan veya dolaylı olduğunu belirtmek ve sahip olduğu temsil yetki belgesini gümrük idarelerine ibraz etmek zorundadır.
 
 Bir başka kişi adına veya hesabına hareket ettiğini beyan etmeyen ya da bir temsil yetkisine sahip olmadığı halde, başka bir kişi adına ya da hesabına hareket ettiğini beyan eden kişi, kendi adına ve kendi hesabına hareket ediyor .
@@ -9,6 +11,8 @@ Bir başka kişi adına veya hesabına hareket ettiğini beyan etmeyen ya da bir
 maddenin 1 inci fıkrasında belirtilen kişiler gümrük idarelerinde dolaylı temsilci olarak iş takip edebilirler.
 
 **Gümrüklerde İş Takibi ve Gümrük Müşavirleri**
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S90 · GMY 2023/S89
 
 **GÜMRÜK KANUNU****  ****MADDE 225- l.** Eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına ilişkin faaliyetler,  hükümleri çerçevesinde, sahipleri ile bunların adına hareket edenler tarafından doğrudan temsil yoluyla veya gümrük müşavirleri tarafından dolaylı temsil yoluyla takip edilir ve sonuçlandırılır. Gerçek kişinin doğrudan temsil yoluyla iş takibi, geçerli vekaletnameye istinaden ticari miktar ve mahiyet arz etmeyen eşyanın ve özel kullanıma mahsus taşıt araçlarının gümrük işlemleri ile ilgili olarak mümkündür. Posta yolu ve hızlı kargo taşımacılığı kapsamında gelen ya da gönderilen, miktarı ve değeri Cumhurbaşkanınca belirlenecek eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması faaliyetlerinin takip edilip sonuçlandırılmasında, posta idaresi ya da hızlı kargo taşımacılığı yapan şirketler dolaylı temsilci olarak yetkili kılınabilir.* *
 
@@ -20,11 +24,17 @@ Doğrudan veya dolaylı temsilcilerin bu Kanunda öngörülen faaliyetlerini yap
 
 **GÜMRÜK KANUNU****  ****MADDE 226- 1.** Gümrük müşavirleri her türlü gümrük işlemini takip ederek sonuçlandırabilirler.
 
+> 🔥 **Çıkmış:** GMY 2022/S100
+
 **2. **Gümrük müşavir yardımcıları bir gümrük müşavirinin yanında çalışır ve onun adına gümrük idarelerinde iş takip edebilirler. Gümrük müşavir yardımcılarının gümrüklerde iş takibine ilişkin sınırlandırmalar yapmaya Gümrük Müsteşarlığı yetkilidir.
 
 **3.** Stajyerler, gümrük idarelerinde iş takibi yapamaz.* *
 
+> 🔥 **Çıkmış:** GMY 2026/S96
+
 **4.** Gümrük müşavir yardımcılarının ve stajyerlerin fiil ve hareketlerinden doğacak mali sorumluluk, yanında çalıştıkları gümrük müşavirine aittir.* *
+
+> 🔥 **Çıkmış:** GMY 2025/S98
 
 **GÜMRÜK KANUNU****  ****MADDE 227****- l.** Gümrük müşavir yardımcısı olabilecek kişilerin aşağıda belirtilen koşullara sahip olmaları gerekir.
 
@@ -34,6 +44,8 @@ b) Medeni hakları kullanma ehliyetine sahip bulunmak,
 
 c) Kamu haklarından mahrum bulunmamak,
 
+> 🔥 **Çıkmış:** GMY 2022/S63
+
 d) Taksirli suçlar hariç olmak üzere; affa uğramış olsalar dahi, ağır hapis veya beş yıldan fazla hapis ya da kaçakçılık, zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, dolanlı iflas, yalan yere şahadet, suç tasnii, iftira *(…)*ile resmi ihale ve alım satımlara fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, terörün finansmanı, Devlet sırlarını açığa vurma, vergi kaçakçılığı veya vergi kaçakçılığına teşebbüs suçları ile 12/4/1991 tarihli ve  sayılı Terörle Mücadele Kanunu kapsamı suçlar ile örgütlü suçlardan hüküm giymemiş olmak
 
 e) Ceza veya disiplin soruşturması sonucunda memuriyetten çıkarılmış olmamak,
@@ -42,6 +54,8 @@ f) i) Hukuk, iktisat, maliye, işletme, muhasebe, bankacılık, kamu yönetimi, 
 
 ii) Diğer öğretim kurumlarından lisans seviyesinde mezun olduktan sonra (i) alt bendinde belirtilen bilim dallarından lisans üstü seviyede diploma almış olmak ya da ön lisans eğitimi veren gümrük, dış ticaret ve Avrupa Birliği* *konularında uzmanlık programı olan meslek yüksek okullarından mezun olmak,
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S83 · GMY 2026/S94
+
 g) Staj amacıyla bir gümrük müşavirinin yanında bir yıl* *çalışmış olmak,
 
 h) Yapılan gümrük mevzuatı ve gümrüğe ilişkin iktisadi, ticari ve mali konuları kapsayan sınavda başarılı olmak,
@@ -49,6 +63,8 @@ h) Yapılan gümrük mevzuatı ve gümrüğe ilişkin iktisadi, ticari ve mali k
 **2.** a) Gümrük idaresinde en az onbeş yıl çalışıp da görevlerinden istifa ederek veya emekli olarak ayrılan memurlardan 1 inci fıkradaki koşulları taşıyanlar, staj koşulu aranmaksızın gümrük müşavir yardımcısı sınavına girebilirler.
 
 b) Gümrük idaresinde en az on beş yıl çalışıp da bunun üç yılını gümrük muayene memuru, gümrük başmemuru ve gümrük müdür yardımcısı görevlerinde geçirenlerden, görevlerinden istifa eden veya emekliye ayrılan ve 1 inci fıkradaki koşulları taşıyanlar sınav ve staj koşulu aranmaksızın gümrük müşavir yardımcısı olabilirler.
+
+> 🔥 **Çıkmış:** GMY 2024/S94
 
 **3. **Yukarıda belirtilen koşulları yerine getirenlere gerekli müracaat belgelerinin tamamlanmasından itibaren altmış gün içinde Gümrük Müsteşarlığı tarafından Gümrük Müşavir Yardımcılığı İzin Belgesi verilir. Gümrük müşavir yardımcıları ancak bu izin belgesini aldıktan sonra mesleki faaliyette bulunabilirler.
 
@@ -62,7 +78,11 @@ b) Gümrük idaresinde gümrük başmüdürü, gümrük muhafaza başmüdürü, 
 
 **GÜMRÜK KANUNU****  ****MADDE 229**- **1.** Gümrük müşavirleri tebligat adreslerinde kullanılacak çalışma yerlerini, bu yerin bağlı bulunduğu Gümrük ve Muhafaza Başmüdürlüğüne* *yazı ile bildirirler.
 
+> 🔥 **Çıkmış:** GMY 2021/S37
+
 **2.** Gümrük müşavirliğinin bir özel hukuk tüzel kişiliği oluşturularak yürütülmesi halinde, gümrük müşavirlerinin kuracağı tüzel kişiliklere gümrük müşavir yardımcıları da ortak olabilirler. Ancak, gümrük müşaviri ve gümrük müşavir yardımcısı birden fazla tüzel kişiliğe ortak olamaz. Gümrük müşavirliğinin bir tüzel kişilik olması halinde, gümrük beyannamesi veya beyanname kabul edilen diğer belgeler üzerine imzasını atmış olanların vergi kaybına neden olan durumu bildiği veya bilmesi gerektiği hallerde, bunlar gümrük idaresine karşı bağlı bulundukları tüzel kişilikle birlikte müteselsilen sorumlu olurlar. Bu hallerde, ilgili gümrük müşavirinin kişisel cezai sorumluluğu saklı kalmak kaydıyla, işlemi yapan kişi ile birlikte tüzel kişilik de gümrük idaresince alınan vergiler ve verilen para cezaları yönünden müteselsilen sorumludur.
+
+> 🔥🔥 **Çıkmış:** GMY 2023/S23 · GMY 2026/S92
 
 **GÜMRÜK KANUNU****  ****MADDE 230-** Gümrük müşavirleri, kanunlara göre tutmaya mecbur oldukları ticari veya kanuni defterlerini, vekaletname ve sözleşmelerini; işlerine dair yazdıkları ve aldıkları mektup, faks, telgraf ve benzeri belgeler ile düzenledikleri fatura, makbuz ve masraflarına ilişkin belgelerin asıllarını ve örneklerini özel kanunlardaki hükümler saklı kalmak kaydıyla beş yıl** **muhafaza etmeye; bunları gümrük müfettişi, gümrük müfettiş yardımcısı, kontrolör, stajyer kontrolör ve yetkili gümrük amir ve memurlarına göstermeye; bunların incelenmesine, denetlenmesine izin vermeye ve gerektiğinde yazılı istek üzerine bunları yukarıda belirtilen görevlilere ibraz etmeye** **mecburdurlar.
 
@@ -162,6 +182,8 @@ RODER 07
 
 (2) Posta yolu ve hızlı kargo taşımacılığına konu, miktar ve değeri  225 inci  göre belirlenen eşyanın gümrük işlemleri, posta idaresi ya da hızlı kargo taşımacılığı yapan şirketlerce vekaletname ibraz edilmeksizin, dolaylı temsilci olarak sonuçlandırılabilir.
 
+> 🔥 **Çıkmış:** GMY 2021/S76
+
 (3) Gümrük idarelerinde dolaylı temsil yoluyla iş takibini, eşya sahibince verilmiş noter tasdikli vekaletnameyi haiz gümrük müşavirleri yapabilir. Ancak kamu kurum ve kuruluşlarınca verilecek vekâletnamelerde noter onayı aranmaz
 
 Vekaletnamelerde en az aşağıdaki hususlara yer verilir;
@@ -186,11 +208,15 @@ c) 1) Devlet, belediye ve özel idarelerle, diğer kamu tüzel kişilerinin memu
 
 2) Bu kurumlarda çalışan memurların durumu, gümrüğe resmi bir belge ile ispat olunur. Gümrük işlemlerini takibe yetkili memurların değiştirilmesi halinde bu durum gümrük idarelerine bildirilir. Bu memurların gerek gümrük beyannamelerinde ve gerekse diğer belgeler üzerinde imzalarının yanına kuruluş unvanını eklemeleri gerekir.
 
+> 🔥 **Çıkmış:** GMY 2025/S99
+
 ç) Kara, deniz ve havayolu işletmeleri ile nakliyeci kuruluş temsilcileri, taşıdıkları eşyanın sadece transit işlemlerini doğrudan temsil yoluyla takip edebilir.
 
 (5) Bu maddede belirtilen vekaletname ve temsilnamelerin gümrük idaresine verilmesi ve bunların düzenli bir şekilde saklanması gerekir. Söz konusu vekaletname ve temsilnameleri ibraz etmeyen kişilerin iş takip etmeleri yasaktır.
 
 (6) Eşya sahipleri veya 561 inci maddede belirtilen kişiler tarafından imzalanan beyannameler ile bu beyannameler kapsamı eşya ve söz konusu eşyanın beyan edildiği gümrük rejimine ilişkin hükümlerin uygulanması için gerekli olan belgeler gümrük müşavir yardımcıları tarafından da verilebilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S100
 
 (7) Gümrük müşavir yardımcıları, beyanda bulunmak üzere muayenelerde gümrük müşaviri yerine hazır bulunabilir ancak, eşya sahiplerine yapılacak tebliğleri kabul edemez ve onların adına sözlü veya yazılı istek veya itirazda bulunamaz. Vekâletnameleri olmak kaydıyla gümrük işlemleri bitirilmiş eşyayı geçici depolama yeri veya antrepodan çıkarabilir.
 
@@ -204,9 +230,15 @@ c) 1) Devlet, belediye ve özel idarelerle, diğer kamu tüzel kişilerinin memu
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 563** - (1) Gümrük müşavirleri imzaladıkları beyanname ile ilgili cezai hükümlerin uygulanması açısından beyannamede belirtilen bilgiler ile beyannameye ekli belgelerin doğruluğundan ve ilgili rejimin gerektirdiği bütün yükümlülüklere uyulmasından, Kanunun  maddesinin ikinci fıkrası saklı kalmak kaydıyla, sorumludur.
 
+> 🔥🔥 **Çıkmış:** GM 2026/S77 · GMY 2021/S84 · GMY 2023/S26
+
 (2) Gümrük müşavirleri; şahıslarına ve şirketlerine ait ibrazı zorunlu izin belge numarası, şirket adı, şirketi temsile yetkili kişiler, ticaret sicil gazetesi vb. bilgi ve belgelerde değişiklik olması halinde bunları bir hafta içinde gümrük müşavirleri derneklerine bildirirler. Söz konusu bilgi ve belgeler dernekler tarafından en geç bir hafta içerisinde ilgili başmüdürlüğe gönderilir. Değişiklik olmayan hallerde ise durum her yılın ikinci ayı içerisinde bir yazı ile gümrük müşavirleri dernekleri vasıtasıyla bağlı bulunulan başmüdürlüğe bildirilir.
 
+> 🔥 **Çıkmış:** GMY 2023/S30
+
 (3) Gümrük müşavirleri yanlarında çalışan müşavir yardımcıları ve stajyerlerin görevden ayrılmaları halinde, bunlar için ilişik kesme belgesi düzenler ve yanlarında çalışmaya başlayacaklardan da bu belgeyi arar. İlk defa göreve başlayacak gümrük müşavir yardımcıları ve stajyerler bu hükmün dışındadır. Müşavir yardımcıları ve stajyerlerin göreve başlama ve ayrılmaları, ilgili gümrük müşaviri tarafından bir hafta içinde gümrük müşavirleri derneğine, bu dernek tarafından da bir hafta içinde bağlı bulunulan gümrük ve muhafaza* *başmüdürlüğüne yazı ile bildirilir. Söz konusu bildirimlere sigorta müdürlükleri tarafından onaylanmış sigortalı işe giriş bildirgesinin bir örneği eklenir. Stajyerlik ve gümrük müşavir yardımcılığı için gerekli bir ve iki yıllık sürelerin hesaplanmasında sigortalı olarak işe başlama tarihi ve sigortalı olarak çalışılan süre dikkate alınır.* *
+
+> 🔥 **Çıkmış:** GMY 2021/S85
 
 (4) Herhangi bir gümrük müşavirliği şirketine bağlı olmaksızın müstakil olarak dolaylı temsilci sıfatıyla gümrük işlemlerini takip eden gümrük müşavirleri, gördükleri hizmet karşılığında elde edecekleri her tür gelir için hesabına beyanda bulundukları kişi veya kuruluş ya da taşımacılara serbest meslek makbuzu düzenlemek zorundadır. Bu kişilerin yaptıkları hizmet karşılığında başka bir şirket veya kişi fatura, makbuz veya benzeri belge düzenleyemez.
 
@@ -313,6 +345,8 @@ d) Türk Gümrük Tarife Cetveli ve İzahnâmesi.
 (2) Fotoğraflı izin belgeleri, ilgililerce gümrük idarelerinde bulundukları süre içerisinde görülebilecek şekilde üzerlerinde bulundurulur.
 
 (3) Müşavirlerin çalışma yeri olan başmüdürlük ve müdürlükçe gümrük müşavirleri ve gümrük müşavir yardımcıları için fotoğraflı bir sicil kütüğü tutulur.
+
+> 🔥 **Çıkmış:** GMY 2021/S77
 
 (4) Gümrük müşavirlerine verilecek izin belgeleri  Harçlar Kanunu uyarınca ruhsat harcına tabidir.
 

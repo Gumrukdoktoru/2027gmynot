@@ -544,6 +544,8 @@ Doğru cevap nasıl kuruluyor? (17 etiketli soru)
 
 - Minimal çift (2): 2022/76 teminat aranmayan hâllerde "boru hattı", çeldirici "her durumda demiryolu" (yalnız basitleştirilmiş usulde aranmaz) · 2023/96 tarife pozisyonu 01.02, çeldiriciler aynı kodlama sisteminin fasıl, 8, 10, 12 haneli düzeyleri.
 
+> 🔥 **Çıkmış:** GM 2025/S5
+
 - Başka hukuk, yanlış alt grup, taraf olmayan (birer): 2024/21 dört transfer fiyatlandırması yöntemi arasında tek gümrük kıymeti yöntemi · 2022/20 idarenin düzenleyici işlemleri arasında tek yasama işlemi kanun · 2021/18 üye olunmayan örgütler arasında NATO.
 
 Çeldiriciler: Dördü aynı karşı listeden, mevzuattaki adlarıyla yazılmış gerçek öğe; aday öğeyi tanır ama hangi listede olduğunu bilmelidir. Karşı liste bazen iki kaynaktan karışık: 2024/56'da iki gerçek GY teminatı (götürü, toplu) ve iki uydurma ad (global, kısmi). Zayıf istisna 2022/40: listeyle ilgisiz sıradan eşya (haritalar, kimyasal maddeler, altın).

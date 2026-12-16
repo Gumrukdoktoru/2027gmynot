@@ -28,9 +28,13 @@ Kendilerinden bu konularda bilgi istenilen kişiler, özel kanunlarda yazılı g
 
 **2. **Gümrük işlemleri nedeniyle elde edilen gizli nitelikteki bilgilerin toplanması, kullanılması, saklanması, saklanma süresi ve üçüncü kişilere verilmesine ilişkin hükümler yönetmelikle belirlenir.
 
+> 🔥 **Çıkmış:** GM 2022/S54
+
 **GÜMRÜK KANUNU ****MADDE 13****- **İlgili kişiler, 11 inci maddede belirtilen belge ve bilgileri gümrük kontrolü amacıyla beş yıl süre ile saklamak zorundadırlar.
 
 Belge saklama süresi;
+
+> 🔥 **Çıkmış:** GMY 2021/S24
 
 a) (b) bendinde* *öngörülen haller dışında, serbest dolaşıma girmek veya ihraç edilmek üzere beyan edilen eşya ile ilgili olarak, serbest dolaşıma giriş veya ihracat beyanlarına ilişkin belgelerin tescil edildiği yılın;
 
@@ -56,6 +60,8 @@ Sonundan itibaren işlemeye başlar.
 
 (3) Mücbir sebep ve beklenmeyen haller şunlardır;
 
+> 🔥 **Çıkmış:** GMY 2023/S57
+
 a) Doğal afetler (yangın, yer sarsıntısı, su basması, don, fırtına, kasırga v.b.)
 
 b) Kanuni grev ve lokavtlar,
@@ -79,6 +85,8 @@ g) Yükümlü firmanın faaliyetinin kamu otoritelerince durdurulması,
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****76 -**** **(1)** **Türkiye Gümrük Bölgesine getirilen ve gümrüğe sunulan eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına ilişkin işlemlerinin Kanunun  maddesinin ikinci fıkrasında belirtilen süreler içinde tamamlanması esastır. Ancak, eşyanın herhangi bir adli veya idari takibata konu olması halinde bu takibat nedeniyle geçen süreler, eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması için dış ticaret mevzuatı ya da sair mevzuat gereğince ibraz edilmesi gereken uygunluk belgesi, kontrol belgesi, ithal lisansı, izin yazısı, gözetim belgesi, tahlil raporu gibi belgelerin alınması veya buna ilişkin işlemlerin yerine getirilmesi sırasında geçen süreler işlem tarihinin başladığı tarihte durdurularak yirmi veya kırkbeş günlük sürelerin hesaplanmasında göz önünde bulundurulmaz ve işlemin sonuçlandığı tarihten itibaren kalan süre verilir.
 
 (2) Eşyanın Kanunun ilgili hükümleri uyarınca tasfiyelik hale gelip gelmediğinin tespitinde Kanunun 46 ncı maddesinin ikinci fıkrasında belirtilen yirmi ve kırkbeş günlük süreler ile yukarıda belirtilen süreler re'sen dikkate alınır. Bu sürelerin gümrükçe bilinmesinin zorunlu olmadığı durumda, eşyanın ilgilisi tarafından vaktinde bilgi verilmemesi nedeniyle tasfiyelik hale geldiği düşünülerek düzenlenen tespit ve tahakkuk belgeleri, ihale ilanının yayımlandığı veya perakende satış ya da tahsis kararının alındığı tarihe kadar yapılan bir başvuru sonucunda, birinci fıkrada belirtilen işlemlerin başlangıç ve bitiş tarihleri dikkate alınarak, süreyi durduran sebepler bulunduğunun anlaşılması durumunda iptal edilir. İhale ilanının yayımlandığı veya perakende satış ya da tahsis kararının alındığı tarihten itibaren yapılacak süreyi durduran sebeplerin bulunduğuna ilişkin başvurular değerlendirilmez.
+
+> 🔥 **Çıkmış:** GMY 2021/S36
 
 (3) Kanunun 46 ncı maddesinin ikinci fıkrasında belirtilen süreler ilgilinin doğrudan veya mutat haberleşme araçları ile kanuni süre veya verilen ek sürenin bitiminden önce** **yazılı başvurusu üzerine gümrük müdürlüklerince uzatılır. Bir ayı aşan süre uzatım taleplerinde, bu talebin gerekçesinin belirtilmesi şarttır.
 
